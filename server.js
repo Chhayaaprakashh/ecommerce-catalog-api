@@ -7,7 +7,7 @@ app.use(express.json());
 // ===============================
 // MongoDB Connection
 // ===============================
-mongoose.connect("mongodb+srv://chhayaaprakashh:Chhaya123@chhaya.9z3la6y.mongodb.net/catalogDB")
+mongoose.connect(process.env.MONGO_URI)
 .then(()=>console.log("MongoDB connected"))
 .catch(err=>console.log(err));
 
